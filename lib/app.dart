@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:homework/pages/number_generator_page.dart';
 
 class MyApp extends StatelessWidget {
